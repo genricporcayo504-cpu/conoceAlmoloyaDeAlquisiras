@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Almoloya de Alquisiras</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="historia.html">Historia</a>
+    <a href="gastronomia.html">Gastronomía</a>
+    <a href="lugares.html">Lugares para visitar</a>
+    <a href="contacto.html" class="active">Contacto</a>
+</nav>
+
+<main class="pagina">
+    <h1>Formulario de contacto</h1>
+
+    <form id="contactoForm" class="form-contacto">
+        <label>
+            Nombre:
+            <input type="text" name="nombre" required>
+        </label>
+
+        <label>
+            Correo:
+            <input type="email" name="correo" required>
+        </label>
+
+        <label>
+            Comentario:
+            <textarea name="comentario" rows="4" required></textarea>
+        </label>
+
+        <button type="submit" class="btn">Enviar</button>
+    </form>
+</main>
+
+<footer>
+    <p>&copy; 2025 Turismo Almoloya de Alquisiras</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
